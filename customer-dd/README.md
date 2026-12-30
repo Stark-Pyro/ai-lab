@@ -4,9 +4,14 @@
 
 ## 用法
 
+手头有什么输什么，自动识别：
+
 ```bash
-python3 dd.py https://example.com
-python3 dd.py https://example.com --name "Example Inc" --out report.md
+python3 dd.py https://example.com        # 官网地址
+python3 dd.py "Example Fireworks Inc"    # 只有公司名（自动搜官网并深查）
+python3 dd.py sales@example.com          # 只有邮箱（查域名/MX 并深查官网）
+python3 dd.py +49-30-12345678            # 只有电话（识别国家 + 反查线索）
+python3 dd.py "Example Inc" --out report.md
 ```
 
 零依赖，只用 Python 3 标准库。
